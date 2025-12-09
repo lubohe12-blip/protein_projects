@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Large data files
+*.npy
+*.npz
+*.pt
+*.pdb
+*.cif
+
+# Embeddings
+data/embeddings/
+
+# Raw structures
+data/structures/
+
+# OpenFold — 巨型目录，不要进仓库
+openfold/
+
+# Checkpoints / Outputs
+checkpoints/
+outputs/
+
